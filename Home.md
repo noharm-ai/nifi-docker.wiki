@@ -1,1 +1,1 @@
-Welcome to the nifi-docker wiki!
+Go to [Basic-Nifi-Usage](Basic-Nifi-Usage)
