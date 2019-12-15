@@ -4,7 +4,7 @@ This tutorial will cover the main proccess of NoHarm integration ilustrated by t
 
 ### Controllers
 * DBCPConnectionPool - Oracle
-* DBCPConnectionPool - MySQL
+* DBCPConnectionPool - PostgreSQL
 * AvroReader
 * AvroRecordSetWriter
 
@@ -16,18 +16,10 @@ Is a QueryDatabaseTable Processor with a DBCPConnectionPool Controller dependenc
 
 Is a ConvertAvroSchema Processor
 
-### Add Hospital Identifier
-
-Is a UpdateRecord Processor
-
-### Try Insert into MySQL
+### Try Insert into PostgreSQL
 
 Is a PutDatabaseRecord Processor with a DBCPConnectionPool Controller dependency.
 
-### Update MySQL on Conflict
+### Update PostgreSQL on Conflict
 
 Is another PutDatabaseRecord Processor with a DBCPConnectionPool Controller dependency.
-
-### Log Success
-
-Is a LogAttribute Processor
